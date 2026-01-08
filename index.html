@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <style>
+        body{
+            background: #4a4548;
+        }
+
+        .container{
+            margin: 0 auto;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        header{
+            background-color: #858585;
+        }
+
+        .clearfix{
+            clear: both;
+        }
+
+        .navbar{
+            position: relative;
+        }
+
+        .navbar li{
+            list-style: none;
+            float: left;
+            padding: 20px;
+            position: relative;
+        }
+
+        .navbar li a{
+            color: white;
+            text-decoration: none;
+            font-family: arial;
+            letter-spacing: 2px;
+        }
+
+        .dropdown{
+            position: absolute;
+            top: 57px;
+            left: 0;
+            display: none;
+        }
+
+        .dropdown li{
+            float: none;
+            background-color: #626262;
+            border-bottom: 1px dotted #9c9c9c;
+            padding: 10px 20px;
+        }
+
+        .dropdown-1{
+            position: absolute;
+            top: 0;
+            left: 100%;
+            width: 155px;
+            display: none;
+        }
+
+        .dropdown-1 li{
+            float: none;
+            background-color: #626262;
+            border-bottom: 1px dotted #9c9c9c;
+            padding: 10px 20px;
+        }
+
+        .navbar li:hover .dropdown{
+            display: block;
+        }
+
+        .dropdown li:hover .dropdown-1{
+            display: block;
+        }
+
+        .navbar li:hover{
+            background-color: #212121;
+        }
+    </style>
+</head>
+
+<body>
+<header>
+    <div class="container">
+        <ul class="navbar">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Portfolio</a></li>
+
+            <li>
+                <a href="#">Services</a>
+                <ul class="dropdown">
+                    <li><a href="#">Services-1</a></li>
+
+                    <li>
+                        <a href="#">Services-2</a>
+                        <ul class="dropdown-1">
+                            <li><a href="#">Services-2-1</a></li>
+                            <li><a href="#">Services-2-2</a></li>
+                            <li><a href="#">Services-2-3</a></li>
+                            <li><a href="#">Services-2-4</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Services-3</a></li>
+                    <li><a href="#">Services-4</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </div>
+    <div class="clearfix"></div>
+</header>
+</body>
+</html>
